@@ -1,17 +1,17 @@
 ## What it is?
-Fakereg is a _load generator_ software for SUSE Manager, which is designed to re-play a load from a data of a real customer and virtually model the infrastructure for the SUSE Manager.
+Infaketure is a testing software for SUSE Manager, which is designed to [re]play a specific load from a scenario. The scenario data is constructed either artificially or is build upon the data of a real customer logs so it virtually models the infrastructure for the SUSE Manager.
 
-It is:
+Infaketure tools are:
 
   - A load analyzer, that figures out how real customer is loaded and compares the results.
 
   - A load model generator, that models a reasonably similar load as supposed to be in the real environment.
 
-  - A load model executor, that actually generates the load on the SUMA. _Currently only on one machine, future is distributed_
+  - A load model executor, that actually generates the load on the SUMA.
 
 It is not:
 
-  - A real-time monitoring tool, although it is using one (Performance Co-Pilot). There are other tools for this, regardless their design.
+  - A generic monitoring tool, although it is using one (Performance Co-Pilot).
 
   - A virtualization infrastructure setup
 
